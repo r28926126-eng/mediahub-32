@@ -7,9 +7,9 @@
 
 ## التنزيل المباشر
 
-انتقل إلى صفحة **[Releases (الإصدارات)](https://github.com/r28926126-eng/mediahub-32/releases/latest)** وحمّل أحد الملفين:
-- **`MediaHub32_Windows8_32bit.zip`** *(حزمة جاهزة تحتوي على البرنامج ودليل `اقرأني.txt`)*
-- **`MediaHub32.exe`** *(ملف التشغيل المباشر)*
+- **[تحميل MediaHub32_Windows8_32bit.zip (~77 KB)](https://github.com/r28926126-eng/mediahub-32/raw/main/dist/MediaHub32_Windows8_32bit.zip)** *(أنصح به — يحتوي على البرنامج ودليل `اقرأني.txt`)*
+- **[تحميل MediaHub32.exe (~226 KB)](https://github.com/r28926126-eng/mediahub-32/raw/main/dist/MediaHub32.exe)** *(ملف التشغيل المباشر)*
+- [صفحة الإصدارات (Releases)](https://github.com/r28926126-eng/mediahub-32/releases/tag/v1.0.0)
 
 ## المميزات
 
