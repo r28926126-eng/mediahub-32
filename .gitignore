@@ -1,0 +1,4 @@
+dist/*.o
+*.tmp
+mediahub_folders.txt
+mediahub32_port.txt
